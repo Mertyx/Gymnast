@@ -1,47 +1,47 @@
 # 01 – Ideový plán projektu
 
-## 1. Formální Název projektu
-**SwingDoll: Physics Gymnast**
+## 1. Název projektu
+**Vector Space Shooter**
 
 ---
 
-## 2. Marketingový úvodník
-Chceš si vyzkoušet, jaké to je být akrobatem na hrazdě, ale nemáš fyzičku a bojíš se, že si zlámeš vaz? SwingDoll je chytlavá 2D ragdoll hra, kde rozhoduje jen tvoje načasování a cit pro fyziku. Rozhoupej se na tyči, chyť rytmus, udělej Salto a dopadni jako profík! Jednoduché ovládání, ale brutální zábava na hodiny.
+## 2. O čem hra je
+Vector Space Shooter je jednoduchá 2D vesmírná střílečka. Ovládáš raketu, sestřeluješ asteroidy, sbíráš XP a při každém novém levelu si vybereš vylepšení. Hra se časem zrychluje a cílem je přežít co nejdéle a nahrát co nejvyšší skóre.
 
 ---
 
-## 3. Popis hry
-* **Základní principy:** Hráč ovládá postavičku (stickmana) složenou z ragdoll kloubů. Postava reaguje na gravitační sílu a setrvačnost.
-* **Funkčnost a možnosti:**
-  * **Chytání/Pouštění tyče:** Stiskem klávesy se ruka přichytí k najbližší tyči. Pustěním klávesy se hráč vymrští do vzduchu.
-  * **Ovládání těla (Tuck & Arch):** Pomocí dalších kláves může hráč tělo buď zkrčit (kolena k hrudníku pro rychlejší rotaci) nebo prohnout/natáhnout (pro nabrání švihu).
-  * **Fyzikální ragdoll:** Při nárazu do překážky nebo pádů na zem tělo nereaguje animací, ale reálnou simulací pádu.
-* **Cíle hráče:**
-  * Překonat danou trať s tyčemi od startu až do cílové dopadové zóny.
-  * Získat co nejvyšší skóre za počet přetočení (flipů) ve vzduchu a čistotu dopadu.
+## 3. Jak se to hraje
+- **Ovládání:**
+  - `WASD` / `Šipky` – pohyb rakety po obrazovce
+  - `Mezerník` – střelba
+  - `1` / `2` / `3` – výběr vylepšení při Level Upu
+  - `R` – restart po prohře
+  - `U` – testovací cheat (přidá XP)
+- **Typy asteroidů:**
+  - **Oranžový:** klasický, padá rovně dolů
+  - **Fialový:** větší a má víc životů
+  - **Červený:** menší, rychlejší a letí přímo na hráče
+- **Vylepšení (Level Up):**
+  - Rychlejší střelba (max. level 5)
+  - Více střel najednou – 1, 2 nebo 3 lasery (max. level 3)
+  - Oprava lodě (+1 život)
+- **Konec hry:** Hráč má 3 životy. Když o všechny přijde, ukáže se Game Over s dosaženým levelem a skóre.
 
 ---
 
-## 4. Popis audiovizuálu
-* **Vizuální styl:**
-  * Čistý, minimalistický 2D flat design / pixel-art.
-  * Postava je jednoduchý Stickman (černé čáry a kruh jako hlava), aby vynikla samotná fyzika pohybu.
-  * Pozadí tvoří jednoduchá městská nebo tělocvičná scéna s kontrastními tyčemi.
-* **Audio:**
-  * **Zvuky:** Jednoduché efekty (SFX) pro chycení tyče (cvaknutí), švih vzduchem (whoosh efekt) a legrační zvuk při tvrdém dopadu na zem.
-  * **Hudba:** Lo-fi nebo energický synth-wave podkres na pozadí, který neruší při soustředění.
+## 4. Vzhled a zvuky
+- **Grafika:** Minimalistický tmavý vesmír s barevně odlišenými asteroidy, zelenými střelami a jednoduchým textovým UI (skóre, životy, level a XP bar). Při zásahu nebo výbuchu objekty krátce probliknou nebo se rozletí.
+- **Zvuky a hudba:** Zatím bez zvuku, v další fázi se přidají jednoduché efekty pro střelbu, výbuchy a hudba do pozadí.
 
 ---
 
-## 5. Chystané použité technologie
-* **Game Engine:** Godot Engine 4.x (využití vestavěného 2D physics enginu – `RigidBody2D`, `PinJoint2D`, `Area2D`).
-* **Jazyk:** GDScript.
-* **Verzování:** Git + GitHub.
-* **Grafika:** Aseprite / Inkscape 
-* **Audio:** BFXR / Audacity na úpravu zvuků.
+## 5. Použité technologie
+- **Engine:** Godot 4
+- **Jazyk:** GDScript
+- **Verzování:** Git a GitHub
 
 ---
 
-## 6. Hypotézy projektu
-1. **Hypotéza 1 (Hratelnost):** Hráči pochopí princip ovládání švihu a krčení těla (Tuck/Arch) do 30 sekund od spuštění hry bez nutnosti číst dlouhý tutoriál.
-2. **Hypotéza 2 (Zábavnost pádu):** Díky ragdoll fyzice budou hráče bavit i neúspěšné pokusy a pády, což sníží frustraci z obtížnosti a donutí je hrát znovu (tzv. "ještě jeden pokus" efekt).
+## 6. Hypotézy
+1. Hráč hned pochopí ovládání i to, co který asteroid dělá, bez potřeby dlouhého návodu.
+2. Zrychlování hry a výběr upgradů bude hráče nutit dávat si další pokusy, aby překonal svoje skóre.
